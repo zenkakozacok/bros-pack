@@ -361,7 +361,7 @@ footer .links{display:flex;gap:8px;flex-wrap:wrap}
       <div class="note" id="nick-note" style="margin:0" data-en="2. Pick an item below">2. Выбери товар ниже</div>
     </div>
 
-    <div class="cat"><h3 data-en="👑 Ranks">👑 Привилегии</h3><span data-en="forever · an upgrade costs only the difference">навсегда · улучшение — только разница в цене</span></div>
+    <div class="cat"><h3 data-en="👑 Ranks">👑 Привилегии</h3><span data-en="forever · an upgrade costs only the difference · in game: /privileges">навсегда · улучшение — только разница в цене · в игре: /privileges</span></div>
     <div class="grid" id="g-ranks"></div>
     <div class="detail card" id="d-ranks"></div>
 
@@ -408,6 +408,12 @@ footer .links{display:flex;gap:8px;flex-wrap:wrap}
         <li data-en="No advertising, including in DMs">Без рекламы, в том числе в ЛС</li>
         <li data-en="Logging out in combat — death, your items drop">Выход из игры в бою — смерть, вещи выпадают</li>
         <li data-en="Donations are not refundable, staff decisions are final">Донат не возвращается, решение администрации окончательное</li>
+      </ul></div>
+      <div class="rule card"><h3 data-en="⚖ Punishments">⚖ Наказания</h3><ul>
+        <li data-en="Mute — no chat, DMs (/msg, /r) or clan chat; on join it shows how long is left">Мут — нельзя писать в чат, в личку (/msg, /r) и клан-чат; при входе видно, сколько осталось</li>
+        <li data-en="Ban — temporary or permanent; the ban screen shows the reason, time and punishment number">Бан — временный или навсегда; на экране бана причина, срок и номер наказания</li>
+        <li data-en="Warnings add up: 3rd — kick, 4th — 30 min ban, 5th — 5 h, 6th — 7 days, 7th–9th — 30 days, 10th — forever">Предупреждения копятся: 3-е — кик, 4-е — бан 30 мин, 5-е — 5 ч, 6-е — 7 дней, 7–9-е — 30 дней, 10-е — навсегда</li>
+        <li data-en="Disagree? Write in Discord with the punishment number (#…)">Не согласен? Напиши в Discord с номером наказания (#…)</li>
       </ul></div>
     </div>
     <h2 style="margin-top:44px" data-en="Questions">Частые вопросы</h2>
@@ -535,6 +541,7 @@ const MONEY = [
 ];
 /* ---------- Что есть на сервере: плитки и страницы-гайды ---------- */
 const FEATURES = [
+  {id:"news",ic:"❄",ru:"Что нового",en:"What's new",dru:"Зима и снег, Зимняя арена, Ядро Вознесения в шахтах, меню привилегий, градиентный ник.",den:"Winter and snow, Winter arena, Ascension Core in mines, ranks menu, gradient nick."},
   {id:"start",ic:"🚀",ru:"С чего начать",en:"Getting started",dru:"Первые 30 минут на сервере: вход, кит, первые деньги, приват, дом и как не потерять вещи.",den:"Your first 30 minutes: joining, kit, first money, a claim, a home and how not to lose your stuff."},
   {id:"farm",ic:"⛏",ru:"Майнинг-ферма",en:"Mining farm",dru:"Бизнес на базе: ест редстоун, приносит деньги даже когда тебя нет. 5 уровней, улучшения, поломки и рейды.",den:"A base business: eats redstone, earns money even while you're away. 5 levels, upgrades, breakdowns and raids."},
   {id:"bosses",ic:"🏰",ru:"Замки и боссы",en:"Castles and bosses",dru:"Где искать замки, как собрать ключ, как победить Ифрита, Громовержца и Пожирателя Бездны.",den:"Where castles are, how to craft the key, how to beat the three bosses."},
@@ -575,6 +582,11 @@ function furnace(inp,out){
 const N=null;
 
 const GUIDES = {
+news: () => `<div class="gd"><span class="eyebrow">${T("Обновление","Update")}</span><h2>${T("Что нового","What's new")}</h2>
+<h3>❄ ${T("Зима на сервере","Winter on the server")}</h3><ul><li>${T("Во всём обычном мире идёт снег — снежинки вокруг тебя под открытым небом (в пещерах и домах нет).","It snows across the whole overworld — flakes fall around you under the open sky (not in caves or houses).")}</li>
+<li>${T("Спавн засыпан снегом, а в дуэлях появилась <b>Зимняя арена</b> с новогодней ёлкой посередине.","Spawn is covered in snow, and duels got a <b>Winter arena</b> with a Christmas tree in the middle.")}</li></ul><h3>💎 ${T("Ядро Вознесения в шахтах","Ascension Core in mines")}</h3><p>${T("Ядро Вознесения теперь можно найти глубоко под землёй (высота −58…16) в новых чанках — примерно одно на 7 чанков. Оно спрятано в камне со всех сторон: без луча и звука, ищи сам.","The Ascension Core can now be found deep underground (Y −58…16) in new chunks — about one per 7 chunks. It's hidden in stone on all sides: no beam, no sound, you have to find it.")}</p><h3>👑 ${T("Меню привилегий","Ranks menu")}</h3><p>${T("<code>/privileges</code> (или <code>/donate</code>) — все привилегии в одном меню: что даёт каждая и все её команды. Команды своей привилегии и тех, что ниже, запускаются прямо кнопкой.","<code>/privileges</code> (or <code>/donate</code>) — every rank in one menu: what each gives and all its commands. Commands of your rank and the ones below run straight from a button.")}</p><h3>🌈 ${T("Ник в чате","Chat nick")}</h3><p>${T("<code>/nickcolor</code> — кроме цветов теперь 7 градиентов и переливающийся ник (премиум-пропуск или Герцог и выше).","<code>/nickcolor</code> — besides colors there are now 7 gradients and an animated nick (premium pass or Duke and above).")}</p><h3>⛏ ${T("Майнинг-ферма","Mining farm")}</h3><p>${T("Ферма теперь строго <b>одна на игрока</b>, деньги в ней сохраняются сразу. Подробнее — в гайде «Майнинг-ферма».","The farm is now strictly <b>one per player</b>, and its money is saved instantly. More in the «Mining farm» guide.")}</p><h3>⚔ ${T("Тренировка и дуэли","Training and duels")}</h3><p>${T("Бот на тренировке по-настоящему машет рукой при ударе и ест золотые яблоки как игрок. В меню тренировки отдельно выбираются сложность и набор.","The training bot really swings when it hits and eats golden apples like a player. The training menu now has separate difficulty and kit choices.")}</p></div>`,
+
+
 bosses: () => `<div class="gd"><span class="eyebrow">${T("Гайд","Guide")}</span><h2>${T("Замки и боссы","Castles and bosses")}</h2>
 <p class="sub">${T("В каждом из трёх миров есть свой замок с алтарём. Вставь ключ в алтарь — появится босс. Победи его вместе с друзьями и забери лут.","Each of the three worlds has its own castle with an altar. Put a key into the altar — the boss appears. Beat it with friends and take the loot.")}</p>
 <div class="cols">
