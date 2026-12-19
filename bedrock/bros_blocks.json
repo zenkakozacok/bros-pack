@@ -1,0 +1,163 @@
+{
+ "format_version": 1,
+ "blocks": {
+  "minecraft:mushroom_stem": {
+   "name": "bros_claim_core",
+   "display_name": "Ядро привата",
+   "only_override_states": true,
+   "geometry": "minecraft:geometry.full_block",
+   "material_instances": {
+    "*": {
+     "texture": "bros_claim_iron_side",
+     "render_method": "opaque"
+    }
+   },
+   "state_overrides": {
+    "down=true,east=false,north=false,south=false,up=false,west=false": {
+     "display_name": "Железный приват",
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "bros_claim_iron_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "bros_claim_iron_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "bros_claim_iron_top",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "down=false,east=true,north=false,south=false,up=false,west=false": {
+     "display_name": "Изумрудный приват",
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "bros_claim_emerald_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "bros_claim_emerald_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "bros_claim_emerald_top",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "down=false,east=false,north=true,south=false,up=false,west=false": {
+     "display_name": "Алмазный приват",
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "bros_claim_diamond_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "bros_claim_diamond_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "bros_claim_diamond_top",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "down=false,east=false,north=false,south=false,up=true,west=false": {
+     "display_name": "Незеритовый приват",
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "bros_claim_netherite_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "bros_claim_netherite_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "bros_claim_netherite_top",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "down=false,east=false,north=false,south=true,up=false,west=false": {
+     "display_name": "Обсидиановый приват",
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "bros_claim_obsidian_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "bros_claim_obsidian_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "bros_claim_obsidian_top",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "down=false,east=false,north=false,south=false,up=false,west=true": {
+     "display_name": "Приват Преисподней",
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "bros_claim_inferno_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "bros_claim_inferno_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "bros_claim_inferno_top",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "down=false,east=false,north=false,south=false,up=false,west=false": {
+     "display_name": "Приват Зевса",
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "bros_claim_zeus_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "bros_claim_zeus_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "bros_claim_zeus_top",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "down=false,east=false,north=true,south=false,up=true,west=false": {
+     "display_name": "Приват Пустоты",
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "bros_claim_void_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "bros_claim_void_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "bros_claim_void_top",
+       "render_method": "opaque"
+      }
+     }
+    }
+   }
+  }
+ }
+}
