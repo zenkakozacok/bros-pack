@@ -2447,6 +2447,737 @@
           "index": 0,
           "value": "bros_fx_far_void_wave0"
         }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:bm_storm_lord_combo",
+        "display_name": "Босс",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_bm_storm_lord_combo"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:bm_storm_lord_quake",
+        "display_name": "Босс",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_bm_storm_lord_quake"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:bm_void_devourer_maul",
+        "display_name": "Босс",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_bm_void_devourer_maul"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:bm_ifrit_human_combo",
+        "display_name": "Босс",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_bm_ifrit_human_combo"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:bm_ifrit_human_reap",
+        "display_name": "Босс",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_bm_ifrit_human_reap"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:bm_ifrit_human_chains",
+        "display_name": "Босс",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_bm_ifrit_human_chains"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_storm_mark",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_storm_mark"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_storm_strike",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_storm_strike"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_storm_wave_spark",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_storm_wave_spark"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_storm_burst",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_storm_burst"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_storm_zap",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_storm_zap"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_storm_hit",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_storm_hit"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_storm_link",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_storm_link"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_meteor",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_meteor"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_pyre",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_pyre"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_wave_fire",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_wave_fire"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_burst",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_burst"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_hit",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_hit"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_jet",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_jet"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_lick",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_lick"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_orb",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_orb"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_fire_twist",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_fire_twist"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_meteor",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_meteor"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_pyre",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_pyre"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_wave_fire",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_wave_fire"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_burst",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_burst"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_snare",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_snare"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_chains",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_chains"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_hit",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_hit"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_jet",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_jet"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_lick",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_lick"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_orb",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_orb"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_blue_twist",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_blue_twist"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_mark",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_mark"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_rift",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_rift"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_grasp",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_grasp"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_spike",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_spike"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_wave_shard",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_wave_shard"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_burst",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_burst"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_hit",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_hit"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_link",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_link"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_ray",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_ray"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_void_orb",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_void_orb"
+        }
       }
     ],
     "minecraft:totem_of_undying": [
