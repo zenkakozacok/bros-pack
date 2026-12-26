@@ -3178,6 +3178,74 @@
           "index": 0,
           "value": "bros_fx_void_orb"
         }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:maho_body_swim",
+        "display_name": "Махорага",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_maho_body_swim"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:maho_body_m1_1j",
+        "display_name": "Махорага",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_maho_body_m1_1j"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:maho_body_m1_2j",
+        "display_name": "Махорага",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_maho_body_m1_2j"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "minecraft:clock",
+        "bedrock_identifier": "bros:fx_far_world_world0",
+        "display_name": "Эффект",
+        "bedrock_options": {
+          "icon": "bros_maho_wheel",
+          "allow_offhand": false,
+          "display_handheld": false
+        },
+        "predicate": {
+          "type": "match",
+          "property": "custom_model_data",
+          "index": 0,
+          "value": "bros_fx_far_world_world0"
+        }
       }
     ],
     "minecraft:totem_of_undying": [
